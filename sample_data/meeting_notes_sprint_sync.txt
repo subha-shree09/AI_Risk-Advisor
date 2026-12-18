@@ -1,0 +1,18 @@
+# Engineering Sprint Sync Meeting Notes
+Date: November 18, 2026
+Attendees: Alice (Lead Architect), Bob (Backend Dev), Charlie (Firmware Lead), Diana (Product Owner)
+
+## Discussion Highlights
+- Bob completed the core WebSocket telemetry broker. Latency is well within 150ms budget.
+- Charlie flagged that the hardware vendor VoltaCore delayed shipping the battery telemetry communication modules by 3 weeks.
+- Alice noted that without these hardware modules, live rover stress testing is completely blocked.
+- Diana raised concerns regarding scope creep: stakeholders requested drone dispatch support in addition to wheeled rovers.
+
+## Active Blockers
+- BLOCKER: VoltaCore battery firmware delay blocks Milestone 2 hardware test bench.
+- BLOCKER: ISO safety audit certification documents pending external compliance counsel signoff.
+
+## Action Items
+- ACTION: Bob to mock the VoltaCore battery API by Friday to unblock edge simulation testing. Assigned to Bob. Priority: P0.
+- ACTION: Diana to freeze rover scope and reject drone feature request until Version 2. Assigned to Diana. Priority: P1.
+- ACTION: Charlie to benchmark battery degradation fallback routines. Assigned to Charlie. Priority: P2.

@@ -1,0 +1,7 @@
+Task_ID,Title,Module,Assignee,Priority,Status,Due_Date,Estimated_Hours
+TSK-101,Implement WebSocket Telemetry Broker,Telemetry,Bob,P0,Completed,2026-11-15,40
+TSK-102,Integrate VoltaCore Battery API,Hardware Gateway,Charlie,P0,Blocked,2026-11-20,60
+TSK-103,Dynamic A* Pathfinding Engine,Navigation,Alice,P1,In Progress,2026-11-25,80
+TSK-104,Customer Mobile App PIN Unlock Screen,Mobile UI,Diana,P2,In Progress,2026-11-28,30
+TSK-105,Safety Killswitch Circuit Benchmarking,Safety,Charlie,P0,Blocked,2026-12-01,50
+TSK-106,RAG Knowledge Base & Risk Advisor Setup,Tooling,Project Team,P1,Completed,2026-11-22,25

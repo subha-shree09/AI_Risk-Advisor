@@ -1,0 +1,20 @@
+# Project Charter & Technical Specification: Autonomous Delivery Fleet Manager
+Version: 1.2
+Date: October 2026
+
+## 1. Executive Summary & Objective
+The Autonomous Delivery Fleet Manager (ADFM) is an enterprise cloud and edge system to orchestrate, dispatch, and track automated electric delivery rovers across urban campus locations.
+
+## 2. Key Modules & Scope
+- Dispatch & Path Planning Optimization Engine: Dynamic routing considering pedestrian traffic and battery constraints.
+- Real-Time Telemetry & Health Monitoring: Sub-second telemetry ingestion over WebSockets with alerting on hardware faults.
+- Mobile Consumer Portal: Native customer mobile app for package unlock and pin verification.
+- Fleet Maintenance Scheduling: Predictive battery degredation analysis.
+
+## 3. Milestones & Delivery Timelines
+- Milestone 1 (Sprint 1-2): Core dispatch algorithms, telemetry pipeline, and mock robot gateway.
+- Milestone 2 (Sprint 3-4): Live rover hardware integration, mobile app pilot, and safety watchdog validation. Target delivery deadline: December 15.
+
+## 4. Dependencies & Constraints
+- Dependency on external third-party battery management API (Vendor: VoltaCore).
+- System must comply with ISO-26262 road and pedestrian safety standards.
